@@ -1,0 +1,14 @@
+<data date="2024-06-01">
+    <stock>
+        <name>Company A</name>
+        <price>400.20</price>
+    </stock>
+    <stock>
+        <name>Company B</name>
+        <price>200.75</price>
+    </stock>
+    <stock>
+        <name>Company C</name>
+        <price>150.25</price>
+    </stock>
+</data>
